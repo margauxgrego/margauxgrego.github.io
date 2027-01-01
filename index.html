@@ -178,6 +178,44 @@ nav{box-shadow:none}
 .carousel-dots button.active,.carousel-btn:hover{background:var(--orange)}
 .cvnote b{color:var(--orange)}
 .badge{box-shadow:none;background:var(--grey);border:none}
+
+/* ── v5 : affirmé, fluide, parcours interactif ── */
+.hero h1{font-size:clamp(38px,5.2vw,70px);line-height:1.04}
+.hero::before,#skills::before,.dark::before{content:'';position:absolute;border-radius:50%;z-index:0;pointer-events:none}
+.hero{position:relative;overflow:hidden}
+.hero::before{width:620px;height:620px;right:-180px;top:-160px;background:var(--blue-l)}
+.hero-wrap,.hero .container{position:relative;z-index:1}
+#skills{position:relative;overflow:hidden}#skills::before{width:380px;height:380px;left:-140px;bottom:-120px;background:var(--orange-l)}
+#skills .container{position:relative;z-index:1}
+.dark{position:relative;overflow:hidden}.dark::before{width:460px;height:460px;right:-120px;bottom:-160px;background:#fff;opacity:.7}
+.dark .container{position:relative;z-index:1}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-bottom:40px}
+.kp div{text-align:center}
+.kp .pill{width:92px;height:92px;border-radius:50%;background:var(--blue);color:#fff;font-size:34px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.kp div:nth-child(even) .pill{background:var(--orange)}
+.kp b{display:block;font-size:20px}.kp span{font-size:14.5px;color:var(--soft);display:block;margin-top:4px}
+.switch{display:flex;gap:10px;margin-bottom:26px}
+.switch button{border:none;cursor:pointer;font:700 14px 'Calibri','Carlito',sans-serif;padding:11px 24px;border-radius:100px;background:var(--grey);color:var(--soft)}
+.switch button.on{background:var(--blue);color:#fff}
+.tl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.tl button{border:none;cursor:pointer;font:700 13px 'Calibri','Carlito',sans-serif;padding:12px 18px;border-radius:100px;background:#e3e6ea;color:var(--ink);transition:background .2s}
+.tl button:hover{background:#cfe6f3}
+.tl button.on{background:var(--orange);color:#fff}
+.detail{background:var(--blue-l);border-radius:32px;padding:38px;display:grid;grid-template-columns:1fr 1.1fr;gap:36px;min-height:290px}
+.detail .logoimg{height:38px;width:auto;margin-bottom:16px;display:block}
+.detail .org{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-d);margin-bottom:10px}
+.detail h3{font-size:28px;margin-bottom:6px;color:var(--ink)}
+.detail .meta{font-size:14px;color:var(--soft);margin-bottom:12px}
+.detail p{font-size:16px;color:var(--soft)}
+.detail ul{list-style:none}
+.detail li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #fff;font-size:15.5px;font-weight:500}
+.detail li::before{content:'';flex:none;width:10px;height:10px;border-radius:50%;background:var(--blue)}
+.detail .init{margin-top:16px;background:var(--orange-l);border-radius:18px;padding:14px 18px;font-size:14.5px;display:block}
+.detail .init b{display:inline-block;margin-right:8px;color:#fff}
+.pj .ctx{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.pj dl{font-size:14px;color:var(--soft)}.pj dt{font-weight:700;color:var(--ink);margin-top:8px}.pj dd{margin:0}
+.lead2{font-size:18px;color:var(--soft);max-width:720px;margin-bottom:34px}
+@media(max-width:900px){.kp{grid-template-columns:1fr 1fr}.detail{grid-template-columns:1fr;padding:26px}.hero::before{width:360px;height:360px}}
 </style>
 </head>
 <body>
@@ -185,13 +223,13 @@ nav{box-shadow:none}
 <nav>
   <a href="#" class="logo"><img src="images/profil.jpg" alt="Margaux Grego">Margaux Grego</a>
   <ul class="nav-links" id="navLinks">
+    <li><a href="#skills">Compétences</a></li>
     <li><a href="#parcours">Parcours</a></li>
     <li><a href="#memoire">Mémoire</a></li>
     <li><a href="#projects">Projets</a></li>
-    <li><a href="#beauty">Beauty Fidelity</a></li>
-    <li><a href="#skills">Compétences</a></li>
-    <li><a href="#cv" class="hl">Voir mon CV</a></li>
+    <li><a href="#beauty">Entrepreneuriat</a></li>
     <li><a href="#apres">Après le BUT</a></li>
+    <li><a href="#cv" class="hl">Voir mon CV</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <button class="mobile-toggle" id="mobileToggle">Menu</button>
@@ -202,78 +240,74 @@ nav{box-shadow:none}
     <div>
       <div class="badges">
         <span class="badge"><img src="images/logo-chronopost.png" alt="Chronopost">Alternante</span>
-        <span class="badge"><img class="sq" src="images/logo-beautyfidelity.png" alt="Beauty Fidelity">Cofondatrice</span>
+        <span class="badge">BUT 3 QLIO · IUT d'Évry</span>
       </div>
-      <h1>Améliorer pour <em>mieux</em> <span>performer</span></h1>
-      <p class="lead">Étudiante en BUT 3 QLIO (supply chain), je prépare un mastère managérial en supply chain, spécialisé en amélioration continue, excellence opérationnelle et supply chain digitale. Je veux aider les entreprises à changer et à progresser.</p>
+      <h1>J'améliore la performance <em>des organisations.</em></h1>
+      <p class="lead">Je repère ce qui freine, je propose une solution avec l'équipe, je mesure le résultat. Je me spécialise en amélioration continue, excellence opérationnelle et supply chain digitale.</p>
       <div class="cta">
-        <a href="documents/CV_Margaux_Grego.pdf" target="_blank" rel="noopener" class="btn btn-k">Voir mon CV</a>
-        <a href="#contact" class="btn btn-o">Me contacter</a>
+        <a href="#skills" class="btn btn-p">Mes compétences</a>
+        <a href="documents/CV_Margaux_Grego.pdf" target="_blank" rel="noopener" class="btn btn-o">Voir mon CV</a>
       </div>
     </div>
     <div class="portrait"><img src="images/profil.jpg" alt="Margaux Grego"></div>
   </div>
-  <div class="figures">
-    <div class="fig"><b>5</b><span>expériences professionnelles depuis 2021</span></div>
-    <div class="fig"><b>4 mois</b><span>pour faire connaître Beauty Fidelity</span></div>
-    <div class="fig"><b>11</b><span>versions de mon application d'évaluation fournisseurs</span></div>
-    <div class="fig"><b>15</b><span>marques partenaires sur le salon Beauty Fidelity</span></div>
-  </div>
 </header>
+
+<section id="skills">
+  <div class="container">
+    <div class="head reveal">
+      <span class="tag">Compétences</span>
+      <h2 class="title">Ce que je <em>sais faire</em></h2>
+      <p class="lead2">Quatre gestes, du terrain à la direction. Je les exerce chez Chronopost et dans mes projets.</p>
+    </div>
+    <div class="kp reveal">
+      <div><div class="pill">1</div><b>Diagnostiquer</b><span>Cartographier un processus, trouver les causes : SIPOC, VSM, Ishikawa, 5 Pourquoi</span></div>
+      <div><div class="pill">2</div><b>Améliorer</b><span>Conduire un PDCA et bâtir la solution avec l'équipe</span></div>
+      <div><div class="pill">3</div><b>Mesurer</b><span>Indicateurs et tableaux de bord : Excel avancé, MicroStrategy, Power BI</span></div>
+      <div><div class="pill">4</div><b>Faire adopter</b><span>Conduite du changement, guides, formation de l'équipe</span></div>
+    </div>
+    <div class="legend reveal"><span><i style="background:var(--blue)"></i>Maîtrisé ou utilisé en entreprise</span><span><i style="background:var(--orange)"></i>En progression</span><span><i style="background:#cfd8de"></i>En apprentissage</span></div>
+    <div class="reveal">
+      <div class="skillrow"><h3>Amélioration continue</h3><div class="chips" style="margin:0"><span class="chip m">PDCA</span><span class="chip m">5S</span><span class="chip m">SIPOC</span><span class="chip m">VSM</span><span class="chip m">Ishikawa</span><span class="chip m">AMDEC</span><span class="chip p">DMAIC</span><span class="chip p">Conduite du changement</span></div></div>
+      <div class="skillrow"><h3>Supply chain</h3><div class="chips" style="margin:0"><span class="chip m">Stocks et inventaires</span><span class="chip m">Analyse des flux</span><span class="chip m">WMS</span><span class="chip p">MRP, DRP, PDP</span><span class="chip p">e-Prelude</span></div></div>
+      <div class="skillrow"><h3>Données et outils</h3><div class="chips" style="margin:0"><span class="chip m">Excel avancé</span><span class="chip m">MicroStrategy</span><span class="chip m">Google Workspace</span><span class="chip p">Power BI, DAX</span><span class="chip">JavaScript</span><span class="chip">Odoo, ERPNext</span></div></div>
+      <div class="skillrow"><h3>IA utilisée avec méthode</h3><div class="chips" style="margin:0"><span class="chip m">Claude</span><span class="chip m">Gemini</span><span class="chip m">ChatGPT</span><span class="chip m">NotebookLM</span></div></div>
+      <div class="skillrow"><h3>Langues</h3><div class="chips" style="margin:0"><span class="chip m">Français · maternelle</span><span class="chip p">Anglais · B1</span><span class="chip">Espagnol · A2</span><span class="chip">Chinois · débutant</span></div></div>
+    </div>
+  </div>
+</section>
 
 <section class="white" id="parcours">
   <div class="container">
     <div class="head reveal">
       <span class="tag">Parcours</span>
-      <h2 class="title">Du magasin <em>au siège</em></h2>
+      <h2 class="title">Où j'ai <em>appris</em> ces compétences</h2>
+      <p class="lead2">Clique sur une étape pour voir ce que j'y ai fait.</p>
     </div>
-    <div class="timeline reveal">
-      <div class="t1">2021 · Le Coq Sportif</div>
-      <div class="t2">2023 · Biocoop</div>
-      <div class="t3">2024 · La Poste</div>
-      <div class="t2">2025 · Kube Design</div>
-      <div class="t4">2026 · Chronopost</div>
-    </div>
-    <div class="xp reveal">
-      <div class="xp-main">
-        <div>
-          <img class="logoimg" src="images/logo-chronopost.png" alt="Chronopost">
-          <h3>Chargée de mission expérience client</h3>
-          <div class="meta">Alternance · siège, Paris 14e · depuis 2026</div>
-          <p>Je transforme les retours des clients en analyses utiles aux équipes et à la direction.</p>
-        </div>
-        <ul class="steps">
-          <li>Analyse mensuelle des retours clients</li>
-          <li>Tableaux de bord NPS et synthèses pour la direction</li>
-          <li>Diffusion des avis positifs auprès des équipes</li>
-          <li>Démarche Lean sur les irritants clients</li>
-        </ul>
-        <div class="init"><b>MON INITIATIVE</b><span>Mon projet de mémoire n'est pas une mission qu'on m'a confiée : j'ai repéré le besoin, proposé la solution et obtenu l'accord de ma tutrice.</span></div>
-      </div>
-      <div class="xp-card"><span class="when">10/2025 → 08/2026</span><h3>Assistante logistique</h3><div class="where">Kube Design · Lisses · Alternance</div><p>Flux, stocks, WMS, anomalies.</p></div>
-      <div class="xp-card"><span class="when">2024 → 2025</span><h3>Factrice</h3><div class="where">La Poste · Intérim</div><p>Tournées, délais, relation client de proximité.</p></div>
-      <div class="xp-card"><span class="when">2023 → 2024</span><h3>Chargée de communication</h3><div class="where">Biocoop Biovivéo · Alternance</div><p>Newsletters, site internet, réseaux sociaux.</p></div>
-      <div class="xp-card"><span class="when">2021 → 2023</span><h3>Vendeuse</h3><div class="where">Le Coq Sportif · Alternance</div><p>Conseil client, caisse, stocks.</p></div>
-    </div>
-    <p class="cvnote reveal" style="margin-top:28px"><b>Formation :</b> BUT 3 QLIO (IUT d'Évry) · cours Supply Chain Analytics, MITx (2026) · Bachelor Communication et Marketing Digital, ISC Paris · BTS Management Commercial Opérationnel.</p>
+    <div class="switch reveal"><button class="on" data-set="xp">Expériences</button><button data-set="fo">Formation</button></div>
+    <div class="tl reveal" id="tl"></div>
+    <div class="detail reveal" id="detail"></div>
   </div>
 </section>
 
 <section class="dark" id="memoire">
   <div class="container reveal">
     <span class="tag">Projet de mémoire · en cours</span>
-    <h2 class="title">Rendre visible les <span style="color:#e83386">irritants clients</span></h2>
-    <div class="mem">
-      <div class="bignum">5 à 15 min<small>pour retrouver où en est un sujet aujourd'hui : informations dispersées entre fichiers, Drive, Trello et messages</small></div>
-      <p style="font-size:17px">Mon but : un suivi commun, simple, fiable, construit avec l'équipe. La vision que je défends : la performance se construit avec les équipes, en organisant mieux le travail, pas en le rendant plus dur.</p>
+    <h2 class="title">Une initiative que j'ai <span style="color:#e07b00">portée</span> chez Chronopost</h2>
+    <p class="lead2">Personne ne me l'a confié. Dans l'équipe Expérience Client, j'ai repéré que le suivi des problèmes récurrents des clients (les irritants) était éclaté. J'ai proposé un tableau commun pour préparer la démarche Lean demandée par la direction.</p>
+    <div class="big3">
+      <div><b>100 %</b><span>des sujets au même endroit</span></div>
+      <div><b>2 min</b><span>maximum pour savoir où en est un sujet</span></div>
+      <div><b>90 %</b><span>des sujets à jour, de leur détection à leur résolution</span></div>
     </div>
-    <div class="flow" style="margin-top:34px">
+    <p class="cvnote" style="margin:0 0 24px">Objectifs que je me fixe pour 2028, à valider avec ma tutrice. Le projet est en cours : ce ne sont pas encore des résultats.</p>
+    <div class="flow">
       <div class="f1">Diagnostiquer<small>où sont les blocages</small></div>
       <div class="f2">Proposer<small>avec l'équipe</small></div>
       <div class="f3">Tester<small>sur 1 ou 2 sujets</small></div>
       <div class="f4">Étendre<small>puis mesurer</small></div>
     </div>
-    <a href="memoire.html" class="btn btn-k">Voir la présentation</a>
+    <a href="memoire.html" class="btn btn-p">Voir la présentation du projet</a>
   </div>
 </section>
 
@@ -281,48 +315,46 @@ nav{box-shadow:none}
   <div class="container">
     <div class="head reveal">
       <span class="tag">Projets</span>
-      <h2 class="title">Des outils pour <em>de vrais utilisateurs</em></h2>
-      <p class="intro">Je définis le besoin et les règles, je teste, je corrige. Outils développés avec l'aide de l'IA.</p>
+      <h2 class="title">Des projets menés, <em>avec un objectif clair</em></h2>
+      <p class="lead2">Projets réalisés à l'IUT d'Évry. Les outils sont développés avec l'aide de l'IA : je définis le besoin et les règles, je teste et je corrige.</p>
     </div>
     <div class="proj reveal">
-      <div class="pj"><div class="big">11</div><h3>Évaluation de fournisseurs</h3><p>Application d'équipe avec note pondérée : délais, communication, qualité, incidents.</p><div class="chips"><span class="chip">JavaScript</span><span class="chip">Firebase</span></div></div>
-      <div class="pj"><div class="big">4</div><h3>Applis du quotidien</h3><p>Suivi d'entraînement, retrouver sa voiture, recettes, contenus personnalisés.</p><div class="chips"><span class="chip">PWA</span><span class="chip">Supabase</span></div></div>
-      <div class="pj"><div class="big">VSM</div><h3>Réseau logistique et Lean</h3><p>Étude du réseau Chronopost, cartographie d'une chaîne de production, cas pharmaceutique.</p><div class="chips"><span class="chip">Lean</span><span class="chip">ISO 9001</span></div></div>
+      <div class="pj"><span class="ctx">Projet d'équipe · IUT d'Évry</span><h3>Évaluer des fournisseurs</h3><dl><dt>Problème</dt><dd>Comparer des fournisseurs de façon objective.</dd><dt>Ce que j'ai fait</dt><dd>Une application web avec une note pondérée : délais 40 %, communication 25 %, qualité 20 %, incidents 15 %.</dd><dt>Résultat</dt><dd>11 versions, puis soutenance.</dd></dl><div class="chips"><span class="chip">JavaScript</span><span class="chip">Firebase</span></div></div>
+      <div class="pj"><span class="ctx">SAE · IUT d'Évry</span><h3>Le réseau logistique de Chronopost</h3><dl><dt>Problème</dt><dd>Comprendre comment fonctionne le réseau et où l'améliorer.</dd><dt>Ce que j'ai fait</dt><dd>Une étude du réseau, une carte de France et des propositions.</dd><dt>Résultat</dt><dd>Un rapport remis.</dd></dl><div class="chips"><span class="chip">Analyse des flux</span></div></div>
+      <div class="pj"><span class="ctx">Groupe de 3 · IUT d'Évry</span><h3>Cartographier un flux avec le VSM</h3><dl><dt>Problème</dt><dd>Repérer les pertes dans la réception des fournisseurs d'une entreprise de robots mixeurs.</dd><dt>Ce que j'ai fait</dt><dd>La cartographie Lean de cette étape.</dd><dt>Résultat</dt><dd>Livrable rendu le 26 novembre 2026.</dd></dl><div class="chips"><span class="chip">Lean</span><span class="chip">VSM</span></div></div>
     </div>
   </div>
 </section>
 
 <section class="white" id="beauty">
   <div class="container reveal">
+    <p class="lead2" style="margin-bottom:22px">En parallèle de mes études, j'applique la même logique à mon propre projet.</p>
     <div class="bfbox">
       <img src="images/logo-beautyfidelity.png" alt="Logo Beauty Fidelity">
       <div>
         <span class="tag pink">Entrepreneuriat</span>
         <h3>Beauty Fidelity, cofondée avec mon associé</h3>
-        <p>Une carte de fidélité digitale pour les professionnelles de la beauté : un QR code, la carte dans Apple Wallet ou Google Wallet, aucune application à télécharger. En 4 mois, en étant force de proposition et réactifs, nous nous sommes fait connaître. J'y apprends à décider en tirant les leçons du passé et de nos erreurs. Je m'occupe de la communication, des vidéos, de la prospection et du cadrage du produit.</p>
+        <p>Une carte de fidélité digitale pour les professionnelles de la beauté : un QR code, la carte dans Apple Wallet ou Google Wallet, aucune application à télécharger. En 4 mois, en étant force de proposition et réactifs, nous nous sommes fait connaître. J'y apprends à décider en tirant les leçons de nos erreurs. Je gère la communication, les vidéos, la prospection et le cadrage du produit.</p>
         <div class="cta">
           <a href="beauty-fidelity.html" class="btn btn-k">En savoir plus</a>
           <a href="https://beautyfidelity.com" target="_blank" rel="noopener" class="btn btn-o">beautyfidelity.com</a>
         </div>
-        <div class="chips"><span class="chip p">Site et application</span><span class="chip p">E-book</span><span class="chip p">Séries vidéo</span><span class="chip p">Salon beauté</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="skills">
-  <div class="container">
-    <div class="head reveal">
-      <span class="tag">Compétences</span>
-      <h2 class="title">Ce que je <em>maîtrise</em>, ce que je développe</h2>
-      <div class="legend"><span><i style="background:var(--blue)"></i>Maîtrisé ou utilisé en entreprise</span><span><i style="background:var(--pink)"></i>En progression</span><span><i style="background:#cfd8de"></i>En apprentissage</span></div>
+<section id="apres">
+  <div class="container reveal">
+    <div class="head">
+      <span class="tag">Après le BUT</span>
+      <h2 class="title">Un bac +5 en alternance, <em>pour aller plus loin</em></h2>
+      <p class="lead2">Je poursuis mes études en bac +5 (master ou autre diplôme reconnu par l'État), en alternance, partout où se trouve la bonne formation. Disponible dès le 8 septembre 2027.</p>
     </div>
-    <div class="reveal">
-      <div class="skillrow"><h3>Amélioration continue</h3><div class="chips" style="margin:0"><span class="chip m">PDCA</span><span class="chip m">5S</span><span class="chip m">SIPOC</span><span class="chip m">VSM</span><span class="chip m">Ishikawa</span><span class="chip m">AMDEC</span><span class="chip p">DMAIC</span><span class="chip p">Conduite du changement</span></div></div>
-      <div class="skillrow"><h3>Supply chain</h3><div class="chips" style="margin:0"><span class="chip m">Stocks et inventaires</span><span class="chip m">Analyse des flux</span><span class="chip m">WMS</span><span class="chip p">MRP, DRP, PDP</span><span class="chip p">e-Prelude</span></div></div>
-      <div class="skillrow"><h3>Données et outils</h3><div class="chips" style="margin:0"><span class="chip m">Excel avancé</span><span class="chip m">MicroStrategy</span><span class="chip m">Google Workspace</span><span class="chip p">Power BI, DAX</span><span class="chip">JavaScript</span><span class="chip">Odoo, ERPNext</span></div></div>
-      <div class="skillrow"><h3>IA</h3><div class="chips" style="margin:0"><span class="chip m">Claude</span><span class="chip m">Gemini</span><span class="chip m">ChatGPT</span><span class="chip m">NotebookLM</span></div></div>
-      <div class="skillrow"><h3>Langues</h3><div class="chips" style="margin:0"><span class="chip m">Français · maternelle</span><span class="chip p">Anglais · B1</span><span class="chip">Espagnol · A2</span><span class="chip">Chinois · débutant</span></div></div>
+    <div class="proj">
+      <div class="pj"><div class="big">1</div><h3>Me spécialiser</h3><p>Amélioration continue et excellence opérationnelle, avec la supply chain digitale : données, IA, outils de pilotage.</p></div>
+      <div class="pj"><div class="big">2</div><h3>Responsable amélioration continue</h3><p>Piloter des projets qui changent le quotidien des équipes, dans un grand groupe, avec une dimension internationale.</p></div>
+      <div class="pj"><div class="big">3</div><h3>Puis dirigeante d'entreprise</h3><p>Innover tout en restant opérationnelle. Beauty Fidelity est mon terrain d'entraînement.</p></div>
     </div>
   </div>
 </section>
@@ -332,7 +364,7 @@ nav{box-shadow:none}
     <span class="tag">Documents</span>
     <h2 class="title">Mon <em>CV</em></h2>
     <div class="docs">
-      <a href="documents/CV_Margaux_Grego.pdf" target="_blank" rel="noopener" class="btn btn-k">Voir mon CV</a>
+      <a href="documents/CV_Margaux_Grego.pdf" target="_blank" rel="noopener" class="btn btn-p">Voir mon CV</a>
       <a href="documents/Planning_Alternance_2026-2027.pdf" target="_blank" rel="noopener" class="btn btn-o">Planning d'alternance 2026-2027</a>
     </div>
     <p class="cvnote"><b>CV pas encore mis à jour :</b> la version en ligne a été déposée le 15 juin 2026.</p>
@@ -353,29 +385,14 @@ nav{box-shadow:none}
       <div class="carousel-dots"></div>
     </div>
     <div class="reveal">
-      <span class="tag pink">Un peu plus de moi</span>
+      <span class="tag">Un peu plus de moi</span>
       <h2 class="title">Se dépasser, <em>partout</em></h2>
       <div class="about-text">
-        <p><strong>Athlétisme</strong> au club Athlé 91 depuis 2021 (hauteur, 400 m haies, longueur), musculation en complément : être bien dans son corps et dans sa tête, c'est ma base pour rester performante.</p>
+        <p><strong>Athlétisme</strong> au club Athlé 91 depuis 2021 (hauteur, 400 m haies, longueur) et musculation : être bien dans son corps et dans sa tête, c'est ma base pour rester performante.</p>
         <p>J'aime les <strong>défis</strong> et les projets d'envergure, et voir mon travail utilisé.</p>
         <p>J'utilise l'<strong>IA</strong> comme une associée : je donne mes critères, je vérifie, je corrige.</p>
         <p>Le reste du temps : voyager, grimper, nager, apprendre des langues.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="white" id="apres">
-  <div class="container reveal">
-    <div class="head">
-      <span class="tag">Après le BUT</span>
-      <h2 class="title">Mon projet : un mastère <em>managérial</em> en supply chain</h2>
-    </div>
-    <div class="proj">
-      <div class="pj"><div class="big">Bac +5</div><h3>En alternance</h3><p>Un diplôme reconnu par l'État, en supply chain, avec du management, de l'amélioration continue et des outils numériques (données, IA, systèmes de pilotage).</p></div>
-      <div class="pj"><div class="big">8 sept.</div><h3>Disponible</h3><p>Disponible dès la fin de mon BUT, le 8 septembre 2027, partout en France.</p></div>
-      <div class="pj"><div class="big">10 ans</div><h3>Où je vais</h3><p>D'abord responsable amélioration continue dans un grand groupe, à piloter des projets qui changent le quotidien des équipes, avec une dimension internationale. Puis dirigeante d'entreprise.</p></div>
-      <div class="pj"><div class="big">+ loin</div><h3>Ce que j'apporte</h3><p>J'entreprends, je ne reste pas sur mes acquis et je me développe avec mon temps, y compris avec l'IA. Je propose, je teste, je mesure.</p></div>
     </div>
   </div>
 </section>
@@ -395,6 +412,31 @@ nav{box-shadow:none}
 </section>
 
 <script>
+const DATA={
+ xp:[
+  {k:'2021 · Le Coq Sportif',org:'Le Coq Sportif · Corbeil-Essonnes · Alternance',t:'Vendeuse',m:'08/2021 → 08/2023',p:'Mes premières années en entreprise : le client au centre.',l:['Accueil et conseil client','Caisse et encaissement','Stocks et inventaires']},
+  {k:'2023 · Biocoop',org:'Biocoop Biovivéo · Athis-Mons · Alternance',t:'Chargée de communication',m:'12/2023 → 09/2024',p:'Faire passer un message clair, à plusieurs publics.',l:['Rédaction de newsletters','Mise à jour du site internet','Animation des réseaux sociaux','Communication terrain']},
+  {k:'2024 · La Poste',org:'La Poste · Saint-Maur-des-Fossés · Intérim',t:'Factrice',m:'09/2024 → 08/2025',p:'Tenir une organisation et des délais au quotidien.',l:['Organisation et distribution du courrier','Gestion des tournées','Respect des délais','Relation client de proximité']},
+  {k:'2025 · Kube Design',org:'Kube Design · Lisses · Alternance',t:'Assistante logistique',m:'10/2025 → 08/2026',p:'Mon premier terrain supply chain : flux, stocks et anomalies.',l:['Retours techniciens, flux entrants et sortants','Suivi des stocks et inventaires','Mise à jour des données dans le WMS','Analyse des anomalies logistiques','Préparation des prestations']},
+  {k:'2026 · Chronopost',logo:'images/logo-chronopost.png',org:'Chronopost · siège, Paris 14e · Alternance',t:'Chargée de mission expérience client',m:'Depuis 2026',p:'Je transforme les retours des clients en analyses utiles aux équipes et à la direction.',l:['Analyse mensuelle des retours clients','Tableaux de bord NPS et synthèses pour la direction','Diffusion des avis positifs auprès des équipes','Démarche Lean sur les irritants clients'],init:'Mon projet de mémoire n\'est pas une mission confiée : j\'ai repéré le besoin, proposé la solution et obtenu l\'accord de ma tutrice.'}
+ ],
+ fo:[
+  {k:'2021 · BTS',org:'Lycée Jean-Baptiste Corot',t:'BTS Management Commercial Opérationnel',m:'2021 → 2023',p:'Management d\'équipe, relation client, gestion d\'une unité commerciale.',l:[]},
+  {k:'2023 · Bachelor',org:'ISC Paris · Levallois-Perret',t:'Bachelor Communication et Marketing Digital',m:'2023 → 2024',p:'Marketing digital, stratégie de contenu, communication d\'entreprise, gestion de projet.',l:[]},
+  {k:'2025 · BUT QLIO',org:'IUT d\'Évry · Organisation et Supply Chain · Alternance',t:'BUT QLIO, 3e année',m:'Septembre 2026 → septembre 2027',p:'Qualité, logistique industrielle et organisation. Rythme : 2 semaines en entreprise, 1 semaine en cours.',l:['Lean management','Qualité : ISO 9001, 14001, 45001','Planification et ERP','Gestion des aléas']},
+  {k:'2026 · MITx',org:'MITx · Massachusetts Institute of Technology · en ligne',t:'Supply Chain Analytics (SC0x)',m:'Février → avril 2026',p:'Cours de la filière MicroMasters en supply chain : analyse de données et décision.',l:[]}
+ ]};
+let cur='xp',idx=4;
+const tl=document.getElementById('tl'),det=document.getElementById('detail');
+function render(){
+ const a=DATA[cur];
+ tl.innerHTML=a.map((e,i)=>'<button data-i="'+i+'" class="'+(i===idx?'on':'')+'">'+e.k+'</button>').join('');
+ const e=a[idx];
+ det.innerHTML='<div>'+(e.logo?'<img class="logoimg" src="'+e.logo+'" alt="">':'')+'<div class="org">'+e.org+'</div><h3>'+e.t+'</h3><div class="meta">'+e.m+'</div><p>'+e.p+'</p></div><div>'+(e.l.length?'<ul>'+e.l.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'')+(e.init?'<div class="init"><b>MON INITIATIVE</b>'+e.init+'</div>':'')+'</div>';
+ tl.querySelectorAll('button').forEach(b=>b.onclick=()=>{idx=+b.dataset.i;render()});
+}
+document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{cur=b.dataset.set;idx=cur==='xp'?4:2;document.querySelectorAll('.switch button').forEach(x=>x.classList.toggle('on',x===b));render()});
+render();
 const toggle=document.getElementById('mobileToggle'),navLinks=document.getElementById('navLinks');
 toggle.addEventListener('click',()=>navLinks.classList.toggle('open'));
 navLinks.querySelectorAll('a').forEach(l=>l.addEventListener('click',()=>navLinks.classList.remove('open')));
