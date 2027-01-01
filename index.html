@@ -440,7 +440,7 @@ const DATA={
  fo:[
   {k:'2021 · BTS',org:'Lycée Jean-Baptiste Corot',t:'BTS Management Commercial Opérationnel',m:'2021 → 2023',p:'Management d\'équipe, relation client, gestion d\'une unité commerciale.',l:[]},
   {k:'2023 · Bachelor',org:'ISC Paris · Levallois-Perret',t:'Bachelor Communication et Marketing Digital',m:'2023 → 2024',p:'Marketing digital, stratégie de contenu, communication d\'entreprise, gestion de projet.',l:[]},
-  {k:'2025 · BUT QLIO',org:'IUT d\'Évry · Organisation et Supply Chain · Alternance',t:'BUT QLIO (2e et 3e année)',m:'Septembre 2025 → septembre 2027 (2e et 3e année)',p:'Qualité, logistique industrielle et organisation. Rythme : 2 semaines en entreprise, 1 semaine en cours.',l:['Lean management','Qualité : ISO 9001, 14001, 45001','Planification et ERP','Gestion des aléas']},
+  {k:'2025-2027 · BUT QLIO',org:'IUT d\'Évry · Organisation et Supply Chain · Alternance',t:'BUT QLIO (2e et 3e année)',m:'Septembre 2025 → septembre 2027 (2e et 3e année)',p:'Qualité, logistique industrielle et organisation. Rythme : 2 semaines en entreprise, 1 semaine en cours.',l:['Lean management','Qualité : ISO 9001, 14001, 45001','Planification et ERP','Gestion des aléas'],il:'MÉMOIRE',init:'Mémoire en cours : piloter les projets d\'amélioration d\'une équipe avec une démarche Lean, à partir d\'un cas réel chez Chronopost. Le sujet étant libre, un projet concret a été préféré à un sujet théorique, pour gagner en expérience et en professionnalisme.'},
   {k:'2026 · MITx',org:'MITx · Massachusetts Institute of Technology · en ligne',t:'Supply Chain Analytics (SC0x)',m:'Février → avril 2026',p:'Cours de la filière MicroMasters en supply chain : analyse de données et décision.',l:[]}
  ]};
 let cur='xp',idx=4;
@@ -449,7 +449,7 @@ function render(){
  const a=DATA[cur];
  tl.innerHTML=a.map((e,i)=>'<button data-i="'+i+'" class="'+(i===idx?'on':'')+'">'+e.k+'</button>').join('');
  const e=a[idx];
- det.innerHTML='<div>'+(e.logo?'<img class="logoimg" src="'+e.logo+'" alt="">':'')+'<div class="org">'+e.org+'</div><h3>'+e.t+'</h3><div class="meta">'+e.m+'</div><p>'+e.p+'</p></div><div>'+(e.l.length?'<ul>'+e.l.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'')+(e.init?'<div class="init"><b>CHOIX DU SUJET</b>'+e.init+'</div>':'')+'</div>';
+ det.innerHTML='<div>'+(e.logo?'<img class="logoimg" src="'+e.logo+'" alt="">':'')+'<div class="org">'+e.org+'</div><h3>'+e.t+'</h3><div class="meta">'+e.m+'</div><p>'+e.p+'</p></div><div>'+(e.l.length?'<ul>'+e.l.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'')+(e.init?'<div class="init"><b>'+(e.il||'CHOIX DU SUJET')+'</b>'+e.init+'</div>':'')+'</div>';
  tl.querySelectorAll('button').forEach(b=>b.onclick=()=>{idx=+b.dataset.i;render()});
 }
 document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{cur=b.dataset.set;idx=cur==='xp'?4:2;document.querySelectorAll('.switch button').forEach(x=>x.classList.toggle('on',x===b));render()});
