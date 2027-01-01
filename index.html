@@ -10,112 +10,134 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23faf6ed'/><text x='50' y='62' text-anchor='middle' font-family='Georgia, serif' font-size='38' font-weight='600' fill='%23c89030'>M.G</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff7fa;--surface:#fff;--ink:#101b4a;--soft:#4a5478;--light:#8c93b0;--line:#f0d9e2;--accent:#1b2a6b;--deep:#111c4f;--accent-light:#fde3ec;--sec:#1b2a6b;--sec-light:#fbd5e2;--warm:#f06a9b}
+:root{--bg:#f7fbfe;--surface:#fff;--ink:#393536;--soft:#5f5a5b;--light:#9a9697;--line:#e3edf3;--blue:#008fd2;--blue-d:#006fa6;--blue-l:#dff2fb;--pink:#e83386;--pink-l:#fde3ef}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-h1,h2,h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.1}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.1}
 a{color:inherit;text-decoration:none}
-::selection{background:var(--accent);color:var(--bg)}
-nav{position:fixed;top:20px;left:20px;right:20px;max-width:1200px;margin:0 auto;background:rgba(255,255,255,.93);backdrop-filter:blur(16px);z-index:100;padding:13px 28px;border-radius:100px;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-.logo{font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:12px}
-.logo img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--accent)}
+nav{position:fixed;top:20px;left:20px;right:20px;max-width:1200px;margin:0 auto;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);z-index:100;padding:12px 28px;border-radius:100px;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:19px;font-weight:700;display:flex;align-items:center;gap:12px}
+.logo img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--pink)}
 .nav-links{display:flex;gap:2px;list-style:none;font-size:14px;font-weight:500}
-.nav-links a{padding:8px 15px;border-radius:100px;color:var(--soft);transition:background .2s,color .2s}
-.nav-links a:hover{background:var(--accent);color:var(--bg)}
-.nav-links a.hl{background:var(--accent);color:var(--bg);font-weight:600}
-.mobile-toggle{display:none;background:var(--accent);color:var(--bg);border:none;padding:9px 16px;border-radius:100px;font:500 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
-section{padding:100px 48px}
+.nav-links a{padding:8px 14px;border-radius:100px;color:var(--soft);transition:background .2s,color .2s}
+.nav-links a:hover{background:var(--blue);color:#fff}
+.nav-links a.hl{background:var(--pink);color:#fff;font-weight:600}
+.mobile-toggle{display:none;background:var(--blue);color:#fff;border:none;padding:9px 16px;border-radius:100px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+section{padding:96px 48px}
 .container{max-width:1100px;margin:0 auto}
-.tag{display:inline-block;font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--sec);background:var(--sec-light);padding:6px 16px;border-radius:100px;margin-bottom:22px}
-h2.title{font-size:clamp(36px,5vw,64px);color:var(--accent);margin-bottom:22px}
-h2.title em,.hero h1 em{font-style:normal;color:var(--warm);font-weight:700}
-.intro{font-size:17px;color:var(--soft);max-width:680px}
-.head{margin-bottom:48px}
-.btn{display:inline-block;padding:13px 26px;border-radius:100px;font-size:14px;font-weight:600;transition:background .2s}
-.btn-p{background:var(--accent);color:var(--bg)}.btn-p:hover{background:var(--deep)}
-.btn-o{border:1px solid var(--ink);color:var(--ink)}.btn-o:hover{background:var(--ink);color:var(--bg)}
-.hero{padding:130px 48px 80px}
-.hero-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
-.status{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;background:var(--surface);border:1px solid var(--line);border-radius:100px;font-size:13px;color:var(--soft);margin-bottom:26px}
-.dot{width:9px;height:9px;border-radius:50%;background:#2d8659;box-shadow:0 0 0 4px rgba(45,134,89,.22)}
-.hero h1{font-size:clamp(40px,5.6vw,78px);color:var(--accent);line-height:.98;margin-bottom:26px}
-.hero p.lead{font-size:18px;color:var(--soft);max-width:520px;margin-bottom:32px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.portrait{max-width:440px;margin-left:auto;aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(31,29,26,.3)}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-d);background:var(--blue-l);padding:6px 16px;border-radius:100px;margin-bottom:20px}
+.tag.pink{color:var(--pink);background:var(--pink-l)}
+h2.title{font-size:clamp(32px,4.4vw,56px);margin-bottom:14px}
+h2.title em{font-style:normal;color:var(--pink)}
+.intro{font-size:17px;color:var(--soft);max-width:600px}
+.head{margin-bottom:44px}
 .white{background:var(--surface)}
-.about-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
-.carousel{position:relative;aspect-ratio:4/5;max-width:460px;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(31,29,26,.3);background:var(--accent-light)}
+.btn{display:inline-block;padding:13px 26px;border-radius:100px;font-size:14px;font-weight:600;transition:background .2s}
+.btn-p{background:var(--blue);color:#fff}.btn-p:hover{background:var(--blue-d)}
+.btn-k{background:var(--pink);color:#fff}.btn-k:hover{background:#c52674}
+.btn-o{border:1.5px solid var(--ink);color:var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+.hero{padding:130px 48px 64px}
+.hero-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,78px);margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero h1 span{color:var(--pink)}
+.lead{font-size:18px;color:var(--soft);max-width:500px;margin-bottom:26px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;background:var(--surface);border:1px solid var(--line);border-radius:100px;font-size:13px;font-weight:600}
+.badge img{height:20px;width:auto;display:block}
+.badge img.sq{border-radius:5px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.portrait{max-width:430px;margin-left:auto;aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(57,53,54,.3);position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.portrait::after{content:'';position:absolute;inset:auto 0 0 0;height:8px;background:linear-gradient(90deg,var(--blue),var(--pink))}
+.figures{max-width:1100px;margin:56px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:32px;border-top:1px solid var(--line)}
+.fig b{display:block;font-size:clamp(34px,4vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--blue)}
+.fig:nth-child(even) b{color:var(--pink)}
+.fig span{display:block;margin-top:8px;font-size:13px;color:var(--soft);line-height:1.4}
+.timeline{display:flex;gap:0;margin:0 0 44px;border-radius:100px;overflow:hidden;font-size:12px;font-weight:700;color:#fff;text-align:center}
+.timeline div{padding:12px 8px;flex:1}
+.t1{background:#393536}.t2{background:#6b6667}.t3{background:#98c8e2;color:#393536!important}.t4{background:var(--blue);flex:1.4!important}
+.xp{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.xp-main{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;border:1px solid var(--line);border-radius:24px;padding:36px;background:var(--surface);border-top:5px solid var(--blue)}
+.xp-main .logoimg{height:38px;width:auto;margin-bottom:18px;display:block}
+.xp-main h3{font-size:26px;margin-bottom:6px}
+.xp-main .meta{font-size:13px;color:var(--light);margin-bottom:14px}
+.xp-main p{color:var(--soft);font-size:15px}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;font-weight:500}
+.steps li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--blue-l);color:var(--blue-d);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.init{grid-column:1/-1;background:var(--pink-l);border-radius:16px;padding:16px 22px;font-size:14.5px;color:var(--ink);display:flex;gap:14px;align-items:center}
+.init b{background:var(--pink);color:#fff;border-radius:100px;padding:4px 12px;font-size:11px;letter-spacing:.08em;white-space:nowrap}
+.xp-card{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--surface)}
+.xp-card .when{font-size:12px;font-weight:700;color:var(--blue-d)}
+.xp-card h3{font-size:19px;margin:4px 0 2px}
+.xp-card .where{font-size:13px;color:var(--pink);font-weight:600;margin-bottom:8px}
+.xp-card p{font-size:14px;color:var(--soft)}
+.flow{display:flex;gap:0;margin:8px 0 30px}
+.flow div{flex:1;padding:18px 22px 18px 34px;color:#fff;font-weight:700;font-size:15px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%,18px 50%);margin-left:-8px}
+.flow div:first-child{clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%);margin-left:0;padding-left:22px}
+.flow small{display:block;font-weight:400;font-size:12px;opacity:.9}
+.f1{background:#393536}.f2{background:var(--blue)}.f3{background:#5fb6e0}.f4{background:var(--pink)}
+.mem{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.bignum{font-size:clamp(48px,7vw,92px);font-weight:800;color:var(--pink);letter-spacing:-.03em;line-height:1}
+.bignum small{display:block;font-size:16px;font-weight:500;color:var(--soft);letter-spacing:0;margin-top:10px}
+.dark{background:#393536;color:#fff}
+.dark .tag{background:rgba(255,255,255,.12);color:#fff}
+.dark h2.title{color:#fff}
+.dark .intro,.dark .mem p{color:rgba(255,255,255,.82)}
+.dark .bignum small{color:rgba(255,255,255,.75)}
+.bfbox{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;border-radius:28px;padding:40px;background:linear-gradient(135deg,var(--pink-l),#fff)}
+.bfbox img{width:96px;height:96px;border-radius:22px;box-shadow:0 12px 28px -10px rgba(232,51,134,.5)}
+.bfbox h3{font-size:30px;margin-bottom:6px}
+.bfbox p{color:var(--soft);margin-bottom:16px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chip{font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:100px;background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.chip.m{background:var(--blue);color:#fff;border-color:var(--blue)}
+.chip.p{background:var(--pink-l);color:var(--pink);border-color:var(--pink-l)}
+.skillrow{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:start}
+.skillrow h3{font-size:17px}
+.legend{display:flex;gap:18px;font-size:12px;color:var(--soft);margin-bottom:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.docs{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.cvnote{margin-top:14px;font-size:13px;color:var(--soft)}
+.cvnote b{color:var(--pink)}
+.proj{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pj{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--surface);display:flex;flex-direction:column;gap:10px}
+.pj h3{font-size:18px}
+.pj p{font-size:14px;color:var(--soft)}
+.pj .big{font-size:38px;font-weight:800;color:var(--blue);letter-spacing:-.03em;line-height:1}
+.pj:nth-child(even) .big{color:var(--pink)}
+.pj .chips{margin-top:auto}
+.about-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.carousel{position:relative;aspect-ratio:4/5;max-width:440px;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(57,53,54,.3);background:var(--blue-l)}
 .carousel-track{display:flex;height:100%;transition:transform .7s ease}
 .carousel-slide{min-width:100%;height:100%}
 .carousel-slide img{width:100%;height:100%;object-fit:cover;display:block}
-.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:none;background:rgba(255,255,255,.88);font-size:18px;cursor:pointer;z-index:3}
-.carousel-btn:hover{background:var(--accent);color:var(--bg)}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:none;background:rgba(255,255,255,.9);font-size:18px;cursor:pointer;z-index:3}
+.carousel-btn:hover{background:var(--pink);color:#fff}
 .prev{left:12px}.next{right:12px}
 .carousel-dots{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:3}
-.carousel-dots button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.65);cursor:pointer;padding:0}
-.carousel-dots button.active{background:var(--accent);width:24px;border-radius:6px}
-.about-text p{font-size:17px;margin-bottom:20px}
-.about-text strong{color:var(--deep);font-weight:600}
-.vision{background:var(--sec);color:var(--bg)}
-.vision .tag{background:rgba(255,247,250,.14);color:var(--accent-light)}
-.vision h2.title{color:var(--warm)}.vision h2.title em{color:#fff}
-.vision p{font-size:18px;color:rgba(255,247,250,.88);max-width:720px;margin-bottom:18px}
-.vision .btn-p{background:var(--warm);color:var(--ink)}.vision .btn-p:hover{background:var(--bg)}
-.vision .btn-o{border-color:var(--bg);color:var(--bg)}.vision .btn-o:hover{background:var(--bg);color:var(--sec)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-.col-title{font-size:28px;color:var(--ink);margin-bottom:10px}
-.row{padding:22px 0;border-top:1px solid var(--line)}
-.row:last-child{border-bottom:1px solid var(--line)}
-.when{font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;color:var(--deep);font-weight:600;letter-spacing:.04em}
-.row h3{font-size:21px;margin:4px 0 2px;color:var(--ink)}
-.where{font-size:14px;color:var(--accent);font-weight:600;margin-bottom:8px}
-.row p,.row li{font-size:14.5px;color:var(--soft)}
-.row ul{list-style:none}
-.row li{padding-left:16px;position:relative;margin-bottom:3px}
-.row li::before{content:'';position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
-.now{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.12em;background:var(--accent);color:var(--bg);padding:3px 10px;border-radius:100px;margin-left:8px;vertical-align:middle}
-.proj-group{font-size:13px;font-family:'Plus Jakarta Sans',sans-serif;color:var(--light);text-transform:uppercase;letter-spacing:.1em;margin:34px 0 6px}
-.proj{display:grid;grid-template-columns:260px 1fr;gap:28px;padding:20px 0;border-top:1px solid var(--line)}
-.proj h3{font-size:20px;color:var(--ink)}
-.proj small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;color:var(--light);margin-top:4px}
-.proj p{font-size:14.5px;color:var(--soft)}
-.note{margin-top:28px;padding:18px 24px;border-left:4px solid var(--warm);background:var(--bg);border-radius:0 12px 12px 0;font-size:14px;color:var(--soft)}
-.skill{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:20px 0;border-top:1px solid var(--line)}
-.skill:last-of-type{border-bottom:1px solid var(--line)}
-.skill h3{font-size:19px;color:var(--accent)}
-.skill p{font-size:15px;color:var(--soft)}
-.bf{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
-.bf p{font-size:16.5px;margin-bottom:16px;color:var(--soft)}
-.bf ul{list-style:none}
-.bf li{padding:12px 0;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
-.bf li strong{color:var(--ink)}
-.docs{display:flex;gap:16px;flex-wrap:wrap}
-.doc{flex:1;min-width:260px;border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--surface);transition:border-color .2s}
-.doc:hover{border-color:var(--accent)}
-.doc h3{font-size:22px;color:var(--accent);margin-bottom:6px}
-.doc p{font-size:14px;color:var(--soft);margin-bottom:12px}
-.doc span{font-size:13px;font-weight:600;color:var(--deep)}
+.carousel-dots button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.7);cursor:pointer;padding:0}
+.carousel-dots button.active{background:var(--pink);width:24px;border-radius:6px}
+.about-text p{font-size:16.5px;margin-bottom:16px}
+.about-text strong{color:var(--blue-d)}
 .contact{text-align:center}
-.contact h2{font-size:clamp(42px,6.5vw,88px);color:var(--accent);margin-bottom:20px}
-.contact h2 em{font-style:normal;color:var(--warm)}
-.contact p.lead{font-size:18px;color:var(--soft);max-width:560px;margin:0 auto 26px}
-.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.footer{max-width:1100px;margin:70px auto 0;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;color:var(--light);letter-spacing:.06em}
-.reveal{opacity:0;transition:opacity .8s ease}
-.reveal.visible{opacity:1}
+.contact h2{font-size:clamp(38px,6vw,80px);margin-bottom:18px}
+.contact h2 em{font-style:normal;color:var(--pink)}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.footer{max-width:1100px;margin:64px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:11px;color:var(--light);letter-spacing:.06em}
+.reveal{opacity:0;transition:opacity .8s ease}.reveal.visible{opacity:1}
 @media(max-width:900px){
-nav{padding:12px 20px;top:14px;left:14px;right:14px}
-.nav-links{display:none}
+nav{padding:12px 20px;top:14px;left:14px;right:14px}.nav-links{display:none}
 .nav-links.open{display:flex;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;background:var(--surface);padding:16px;border-radius:24px;border:1px solid var(--line)}
-.mobile-toggle{display:block}
-section{padding:76px 24px}.hero{padding:104px 24px 60px}
-.hero-wrap,.about-layout,.two,.bf{grid-template-columns:1fr;gap:44px}
-.portrait{margin:0 auto;max-width:340px}.carousel{margin:0 auto;max-width:340px}
-.proj,.skill{grid-template-columns:1fr;gap:6px}
-.footer{flex-direction:column;gap:6px;text-align:center}
-}
+.mobile-toggle{display:block}section{padding:72px 24px}.hero{padding:104px 24px 48px}
+.hero-wrap,.xp-main,.mem,.about-layout,.xp,.proj{grid-template-columns:1fr}
+.xp-main{padding:26px;gap:22px}.portrait,.carousel{margin:0 auto;max-width:340px}
+.figures{grid-template-columns:1fr 1fr}.timeline{border-radius:18px;flex-wrap:wrap}
+.flow{flex-direction:column;gap:6px}.flow div,.flow div:first-child{clip-path:none;margin:0;border-radius:12px;padding:14px 18px}
+.bfbox{grid-template-columns:1fr;padding:28px}.skillrow{grid-template-columns:1fr;gap:8px}
+.init{flex-direction:column;align-items:flex-start}.footer{flex-direction:column;gap:6px;text-align:center}}
 </style>
 </head>
 <body>
@@ -123,12 +145,12 @@ section{padding:76px 24px}.hero{padding:104px 24px 60px}
 <nav>
   <a href="#" class="logo"><img src="images/profil.jpg" alt="Margaux Grego">Margaux Grego</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="#about">À propos</a></li>
-    <li><a href="#vision">Vision</a></li>
     <li><a href="#parcours">Parcours</a></li>
+    <li><a href="#memoire">Mémoire</a></li>
     <li><a href="#projects">Projets</a></li>
+    <li><a href="#beauty">Beauty Fidelity</a></li>
     <li><a href="#skills">Compétences</a></li>
-    <li><a href="#documents" class="hl">Documents</a></li>
+    <li><a href="#cv" class="hl">Voir mon CV</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <button class="mobile-toggle" id="mobileToggle">Menu</button>
@@ -137,24 +159,149 @@ section{padding:76px 24px}.hero{padding:104px 24px 60px}
 <header class="hero">
   <div class="hero-wrap">
     <div>
-      <div class="status"><span class="dot"></span>BUT 3 QLIO · Alternante chez Chronopost</div>
-      <h1>Améliorer pour <em>mieux</em> performer</h1>
-      <p class="lead">
-        Je prépare un métier de chargée de projet supply chain, avec une dominante
-        amélioration continue. J'aime les projets qui changent vraiment la façon de
-        travailler, et voir le résultat utilisé par les équipes.
-        Je cherche une alternance en bac +5 pour la rentrée 2027.
-      </p>
+      <div class="badges">
+        <span class="badge"><img src="images/logo-chronopost.png" alt="Chronopost">Alternante</span>
+        <span class="badge"><img class="sq" src="images/logo-beautyfidelity.png" alt="Beauty Fidelity">Cofondatrice</span>
+      </div>
+      <h1>Améliorer pour <em>mieux</em> <span>performer</span></h1>
+      <p class="lead">Étudiante en BUT 3 QLIO (supply chain), je vise un poste de chargée de projet avec une dominante amélioration continue. Je cherche une alternance bac +5 pour la rentrée 2027.</p>
       <div class="cta">
-        <a href="#vision" class="btn btn-p">Ma vision et mon mémoire</a>
+        <a href="documents/CV_Margaux_Grego.pdf" target="_blank" rel="noopener" class="btn btn-k">Voir mon CV</a>
         <a href="#contact" class="btn btn-o">Me contacter</a>
       </div>
     </div>
     <div class="portrait"><img src="images/profil.jpg" alt="Margaux Grego"></div>
   </div>
+  <div class="figures">
+    <div class="fig"><b>5</b><span>expériences professionnelles depuis 2021</span></div>
+    <div class="fig"><b>30 000</b><span>lignes de stock analysées par mon outil</span></div>
+    <div class="fig"><b>11</b><span>versions de mon application d'évaluation fournisseurs</span></div>
+    <div class="fig"><b>15</b><span>marques partenaires sur le salon Beauty Fidelity</span></div>
+  </div>
 </header>
 
-<section class="white" id="about">
+<section class="white" id="parcours">
+  <div class="container">
+    <div class="head reveal">
+      <span class="tag">Parcours</span>
+      <h2 class="title">Du magasin <em>au siège</em></h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="t1">2021 · Le Coq Sportif</div>
+      <div class="t2">2023 · Biocoop</div>
+      <div class="t3">2024 · La Poste</div>
+      <div class="t2">2025 · Kube Design</div>
+      <div class="t4">2026 · Chronopost</div>
+    </div>
+    <div class="xp reveal">
+      <div class="xp-main">
+        <div>
+          <img class="logoimg" src="images/logo-chronopost.png" alt="Chronopost">
+          <h3>Chargée de mission expérience client</h3>
+          <div class="meta">Alternance · siège, Paris 14e · depuis 2026</div>
+          <p>Je transforme les retours des clients en analyses utiles aux équipes et à la direction.</p>
+        </div>
+        <ul class="steps">
+          <li>Analyse mensuelle des retours clients</li>
+          <li>Tableaux de bord NPS et synthèses pour la direction</li>
+          <li>Diffusion des avis positifs auprès des équipes</li>
+          <li>Démarche Lean sur les irritants clients</li>
+        </ul>
+        <div class="init"><b>MON INITIATIVE</b><span>Mon projet de mémoire n'est pas une mission qu'on m'a confiée : j'ai repéré le besoin, proposé la solution et obtenu l'accord de ma tutrice.</span></div>
+      </div>
+      <div class="xp-card"><span class="when">10/2025 → 08/2026</span><h3>Assistante logistique</h3><div class="where">Kube Design · Lisses · Alternance</div><p>Flux, stocks, WMS, anomalies. Projet PDCA pour fiabiliser la préparation des prestations, et deux outils de suivi de stock.</p></div>
+      <div class="xp-card"><span class="when">2024 → 2025</span><h3>Factrice</h3><div class="where">La Poste · Intérim</div><p>Tournées, délais, relation client de proximité.</p></div>
+      <div class="xp-card"><span class="when">2023 → 2024</span><h3>Chargée de communication</h3><div class="where">Biocoop Biovivéo · Alternance</div><p>Newsletters, site internet, réseaux sociaux.</p></div>
+      <div class="xp-card"><span class="when">2021 → 2023</span><h3>Vendeuse</h3><div class="where">Le Coq Sportif · Alternance</div><p>Conseil client, caisse, stocks.</p></div>
+    </div>
+    <p class="cvnote reveal" style="margin-top:28px"><b>Formation :</b> BUT 3 QLIO (IUT d'Évry) · cours Supply Chain Analytics, MITx (2026) · Bachelor Communication et Marketing Digital, ISC Paris · BTS Management Commercial Opérationnel.</p>
+  </div>
+</section>
+
+<section class="dark" id="memoire">
+  <div class="container reveal">
+    <span class="tag">Projet de mémoire · en cours</span>
+    <h2 class="title">Rendre visible les <span style="color:#e83386">irritants clients</span></h2>
+    <div class="mem">
+      <div class="bignum">5 à 15 min<small>pour retrouver où en est un sujet aujourd'hui : informations dispersées entre fichiers, Drive, Trello et messages</small></div>
+      <p style="font-size:17px">Mon but : un suivi commun, simple, fiable, construit avec l'équipe. La vision que je défends : la performance se construit avec les équipes, en organisant mieux le travail, pas en le rendant plus dur.</p>
+    </div>
+    <div class="flow" style="margin-top:34px">
+      <div class="f1">Diagnostiquer<small>où sont les blocages</small></div>
+      <div class="f2">Proposer<small>avec l'équipe</small></div>
+      <div class="f3">Tester<small>sur 1 ou 2 sujets</small></div>
+      <div class="f4">Étendre<small>puis mesurer</small></div>
+    </div>
+    <a href="memoire.html" class="btn btn-k">Voir la présentation</a>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="head reveal">
+      <span class="tag">Projets</span>
+      <h2 class="title">Des outils pour <em>de vrais utilisateurs</em></h2>
+      <p class="intro">Je définis le besoin et les règles, je teste, je corrige. Outils développés avec l'aide de l'IA.</p>
+    </div>
+    <div class="proj reveal">
+      <div class="pj"><div class="big">2</div><h3>Outils de suivi de stock</h3><p>Import du WMS, alertes de rupture, détection d'anomalies. Utilisés au quotidien chez Kube Design.</p><div class="chips"><span class="chip">WMS</span><span class="chip">KPI</span></div></div>
+      <div class="pj"><div class="big">11</div><h3>Évaluation de fournisseurs</h3><p>Application d'équipe avec note pondérée : délais, communication, qualité, incidents.</p><div class="chips"><span class="chip">JavaScript</span><span class="chip">Firebase</span></div></div>
+      <div class="pj"><div class="big">PDCA</div><h3>Préparation des prestations</h3><p>Analyse des causes, essais de solutions. Un partage de dossier remplace les réunions qui ne fonctionnaient pas.</p><div class="chips"><span class="chip">SIPOC</span><span class="chip">AMDEC</span><span class="chip">Ishikawa</span></div></div>
+      <div class="pj"><div class="big">4</div><h3>Applis du quotidien</h3><p>Suivi d'entraînement, retrouver sa voiture, recettes, contenus personnalisés.</p><div class="chips"><span class="chip">PWA</span><span class="chip">Supabase</span></div></div>
+      <div class="pj"><div class="big">VSM</div><h3>Réseau logistique et Lean</h3><p>Étude du réseau Chronopost, cartographie d'une chaîne de production, cas pharmaceutique.</p><div class="chips"><span class="chip">Lean</span><span class="chip">ISO 9001</span></div></div>
+      <div class="pj"><div class="big">1</div><h3>LaminaFidelity</h3><p>Carte de fidélité digitale pour commerces indépendants.</p><div class="chips"><span class="chip p">Produit</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="beauty">
+  <div class="container reveal">
+    <div class="bfbox">
+      <img src="images/logo-beautyfidelity.png" alt="Logo Beauty Fidelity">
+      <div>
+        <span class="tag pink">Entrepreneuriat</span>
+        <h3>Beauty Fidelity, cofondée avec Adrien</h3>
+        <p>Une carte de fidélité digitale pour les professionnelles de la beauté : un QR code, la carte dans Apple Wallet ou Google Wallet, aucune application à télécharger. Je m'occupe de la communication, des vidéos, de la prospection et du cadrage du produit.</p>
+        <div class="cta">
+          <a href="beauty-fidelity.html" class="btn btn-k">En savoir plus</a>
+          <a href="https://beautyfidelity.com" target="_blank" rel="noopener" class="btn btn-o">beautyfidelity.com</a>
+        </div>
+        <div class="chips"><span class="chip p">Site et application</span><span class="chip p">E-book</span><span class="chip p">Séries vidéo</span><span class="chip p">Salon Aynalia</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="head reveal">
+      <span class="tag">Compétences</span>
+      <h2 class="title">Ce que je <em>maîtrise</em>, ce que je développe</h2>
+      <div class="legend"><span><i style="background:var(--blue)"></i>Maîtrisé ou utilisé en entreprise</span><span><i style="background:var(--pink)"></i>En progression</span><span><i style="background:#cfd8de"></i>En apprentissage</span></div>
+    </div>
+    <div class="reveal">
+      <div class="skillrow"><h3>Amélioration continue</h3><div class="chips" style="margin:0"><span class="chip m">PDCA</span><span class="chip m">5S</span><span class="chip m">SIPOC</span><span class="chip m">VSM</span><span class="chip m">Ishikawa</span><span class="chip m">AMDEC</span><span class="chip p">DMAIC</span><span class="chip p">Conduite du changement</span></div></div>
+      <div class="skillrow"><h3>Supply chain</h3><div class="chips" style="margin:0"><span class="chip m">Stocks et inventaires</span><span class="chip m">Analyse des flux</span><span class="chip m">WMS</span><span class="chip p">MRP, DRP, PDP</span><span class="chip p">e-Prelude</span></div></div>
+      <div class="skillrow"><h3>Données et outils</h3><div class="chips" style="margin:0"><span class="chip m">Excel avancé</span><span class="chip m">MicroStrategy</span><span class="chip m">Google Workspace</span><span class="chip p">Power BI, DAX</span><span class="chip">JavaScript</span><span class="chip">Odoo, ERPNext</span></div></div>
+      <div class="skillrow"><h3>IA</h3><div class="chips" style="margin:0"><span class="chip m">Claude</span><span class="chip m">Gemini</span><span class="chip m">ChatGPT</span><span class="chip m">NotebookLM</span></div></div>
+      <div class="skillrow"><h3>Langues</h3><div class="chips" style="margin:0"><span class="chip m">Français · maternelle</span><span class="chip p">Anglais · B1</span><span class="chip">Espagnol · A2</span><span class="chip">Chinois · débutant</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="cv">
+  <div class="container reveal">
+    <span class="tag">Documents</span>
+    <h2 class="title">Mon <em>CV</em></h2>
+    <div class="docs">
+      <a href="documents/CV_Margaux_Grego.pdf" target="_blank" rel="noopener" class="btn btn-k">Voir mon CV</a>
+      <a href="documents/Planning_Alternance_2026-2027.pdf" target="_blank" rel="noopener" class="btn btn-o">Planning d'alternance 2026-2027</a>
+    </div>
+    <p class="cvnote"><b>CV pas encore mis à jour :</b> la version en ligne a été déposée le 15 juin 2026.</p>
+  </div>
+</section>
+
+<section id="about">
   <div class="container about-layout">
     <div class="carousel reveal" id="carousel" aria-label="Photos de sport">
       <div class="carousel-track">
@@ -168,191 +315,14 @@ section{padding:76px 24px}.hero{padding:104px 24px 60px}
       <div class="carousel-dots"></div>
     </div>
     <div class="reveal">
-      <span class="tag">À propos</span>
-      <h2 class="title">Un peu plus <em>de moi</em></h2>
+      <span class="tag pink">Un peu plus de moi</span>
+      <h2 class="title">Se dépasser, <em>partout</em></h2>
       <div class="about-text">
-        <p>Je suis souriante, organisée et rigoureuse. J'aime les choses claires et bien faites. Ce qui me motive, ce sont les <strong>projets d'envergure</strong> et les défis, pas les tâches répétitives : j'ai besoin de voir que mon travail est utile et utilisé.</p>
-        <p>Je fais de l'<strong>athlétisme</strong> au club Athlé 91 de Viry-Châtillon depuis 2021 (hauteur, 400 m haies, longueur), et de la musculation en complément. Se dépasser et être bien dans son corps comme dans sa tête, c'est ma base pour rester performante.</p>
-        <p>J'utilise beaucoup l'<strong>IA</strong> pour créer des outils, structurer mes documents et m'entraîner. Je donne mes critères, je vérifie et je corrige. Je ne suis pas ce qu'elle dicte : je la vois comme une associée, pas comme une simple source de réponses.</p>
-        <p>J'apprends en faisant, et je pars toujours d'un problème réel. Le reste de mon temps : voyager, grimper, nager, découvrir des langues.</p>
+        <p><strong>Athlétisme</strong> au club Athlé 91 depuis 2021 (hauteur, 400 m haies, longueur), musculation en complément : être bien dans son corps et dans sa tête, c'est ma base pour rester performante.</p>
+        <p>J'aime les <strong>défis</strong> et les projets d'envergure, et voir mon travail utilisé.</p>
+        <p>J'utilise l'<strong>IA</strong> comme une associée : je donne mes critères, je vérifie, je corrige.</p>
+        <p>Le reste du temps : voyager, grimper, nager, apprendre des langues.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="vision" id="vision">
-  <div class="container reveal">
-    <span class="tag">Vision</span>
-    <h2 class="title">La performance,<br><em>avec</em> les équipes</h2>
-    <p>Je veux aider les entreprises à devenir plus performantes, plus actives, plus conquérantes. Pas en rendant le travail plus dur pour ceux qui le font, mais en l'organisant mieux : informations claires, processus simples, outils utilisables par tous.</p>
-    <p>Pour moi, un changement qui marche est un changement que l'équipe comprend et adopte. On teste en petit, on demande l'avis des gens à chaque étape, on mesure un avant et un après.</p>
-    <p>C'est exactement ce que je fais dans mon <strong>projet de mémoire</strong>, et c'est l'état d'esprit que j'applique dans <strong>Beauty Fidelity</strong>, l'entreprise que je cofonde.</p>
-    <div class="cta" style="margin-top:30px">
-      <a href="memoire.html" class="btn btn-p">Mon projet de mémoire</a>
-      <a href="beauty-fidelity.html" class="btn btn-o">Beauty Fidelity</a>
-    </div>
-  </div>
-</section>
-
-<section id="parcours">
-  <div class="container">
-    <div class="head reveal">
-      <span class="tag">Parcours</span>
-      <h2 class="title">Du magasin <em>au siège</em></h2>
-      <p class="intro">Commerce, puis communication, puis supply chain. Un fil conducteur : la relation client et l'organisation.</p>
-    </div>
-    <div class="two reveal">
-      <div>
-        <h3 class="col-title">Expériences</h3>
-        <div class="row">
-          <span class="when">2026 → en cours</span>
-          <h3>Chargée de mission expérience client <span class="now">EN COURS</span></h3>
-          <div class="where">Chronopost · siège, Paris 14e · Alternance</div>
-          <p style="margin-bottom:8px">Au sein du pôle Expérience Client de la direction Innovation, Projets et Expérience Client, je transforme les retours des clients en analyses utiles aux équipes et à la direction.</p>
-          <ul>
-            <li>Analyse mensuelle des retours clients et tableaux de bord NPS</li>
-            <li>Synthèses et présentations pour la direction</li>
-            <li>Diffusion des avis positifs clients auprès des équipes</li>
-            <li>Participation à la démarche Lean sur les irritants clients</li>
-            <li><strong>Projet de suivi des irritants (mon mémoire) : une initiative personnelle.</strong> Personne ne me l'a confié : j'ai repéré le besoin, proposé la solution et obtenu l'accord de ma tutrice</li>
-          </ul>
-        </div>
-        <div class="row">
-          <span class="when">10/2025 → 08/2026</span>
-          <h3>Assistante logistique</h3>
-          <div class="where">Kube Design · Lisses · Alternance</div>
-          <ul>
-            <li>Retours techniciens, flux entrants et sortants, stocks, inventaires</li>
-            <li>Mise à jour du WMS, analyse des anomalies</li>
-            <li>Projet PDCA pour fiabiliser la préparation des prestations</li>
-            <li>Deux outils de suivi de stock créés à partir des exports du WMS</li>
-          </ul>
-        </div>
-        <div class="row">
-          <span class="when">09/2024 → 08/2025</span>
-          <h3>Factrice</h3>
-          <div class="where">La Poste · Saint-Maur-des-Fossés · Intérim</div>
-          <p>Tournées, respect des délais, relation client de proximité.</p>
-        </div>
-        <div class="row">
-          <span class="when">12/2023 → 09/2024</span>
-          <h3>Chargée de communication</h3>
-          <div class="where">Biocoop Biovivéo · Athis-Mons · Alternance</div>
-          <p>Newsletters, site internet, réseaux sociaux, communication terrain.</p>
-        </div>
-        <div class="row">
-          <span class="when">08/2021 → 08/2023</span>
-          <h3>Vendeuse</h3>
-          <div class="where">Le Coq Sportif · Corbeil-Essonnes · Alternance</div>
-          <p>Conseil client, caisse, stocks et inventaires.</p>
-        </div>
-      </div>
-      <div>
-        <h3 class="col-title">Formation</h3>
-        <div class="row">
-          <span class="when">2026 → 2027</span>
-          <h3>BUT QLIO, 3e année <span class="now">EN COURS</span></h3>
-          <div class="where">IUT d'Évry · Organisation et Supply Chain · Alternance</div>
-          <p>Lean management, qualité (ISO 9001, 14001, 45001), planification, gestion des aléas, ERP. Rythme : 2 semaines en entreprise, 1 semaine en cours.</p>
-        </div>
-        <div class="row">
-          <span class="when">02/2026 → 04/2026</span>
-          <h3>Supply Chain Analytics (SC0x)</h3>
-          <div class="where">MITx · MIT · cours en ligne</div>
-          <p>Cours de la filière MicroMasters en supply chain : analyse de données et décision.</p>
-        </div>
-        <div class="row">
-          <span class="when">2023 → 2024</span>
-          <h3>Bachelor Communication et Marketing Digital</h3>
-          <div class="where">ISC Paris · Levallois-Perret</div>
-          <p>Marketing digital, stratégie de contenu, gestion de projet.</p>
-        </div>
-        <div class="row">
-          <span class="when">2021 → 2023</span>
-          <h3>BTS Management Commercial Opérationnel</h3>
-          <div class="where">Lycée Jean-Baptiste Corot</div>
-          <p>Management d'équipe, relation client, gestion d'une unité commerciale.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="white" id="projects">
-  <div class="container">
-    <div class="head reveal">
-      <span class="tag">Projets</span>
-      <h2 class="title">Des outils pour <em>de vrais utilisateurs</em></h2>
-      <p class="intro">Je pars d'un besoin, je définis les règles, je teste et je corrige. Mes outils sont développés avec l'aide de l'IA (Claude, Codex) : je ne me présente pas comme développeuse.</p>
-    </div>
-    <div class="reveal">
-      <div class="proj-group">En entreprise et en cours</div>
-      <div class="proj"><div><h3>Suivi des irritants clients</h3><small>Chronopost · mémoire · mon initiative</small></div><p>Centraliser le suivi des problèmes récurrents des clients, de leur détection à leur résolution. <a href="memoire.html" style="color:var(--deep);font-weight:600">En savoir plus</a></p></div>
-      <div class="proj"><div><h3>Fiabiliser la préparation des prestations</h3><small>Kube Design · PDCA</small></div><p>Analyse des causes (SIPOC, AMDEC, Ishikawa), essai de plusieurs solutions. Les réunions de coordination n'ont pas fonctionné : un partage de dossier a été retenu.</p></div>
-      <div class="proj"><div><h3>Applications de suivi de stock</h3><small>Kube Design · WMS</small></div><p>Import d'un export du WMS, indicateurs, alertes de rupture et règles de détection d'anomalies. Utilisées au quotidien sur des fichiers de plusieurs dizaines de milliers de lignes.</p></div>
-      <div class="proj"><div><h3>Évaluation de fournisseurs</h3><small>Projet d'équipe · UP4.0</small></div><p>Application web avec une note pondérée (délais, communication, qualité, incidents). Onze versions, puis soutenance.</p></div>
-      <div class="proj"><div><h3>Réseau logistique et Lean</h3><small>SAE · BUT QLIO</small></div><p>Étude du réseau de Chronopost, cartographie VSM d'une chaîne de production, cas de distribution pharmaceutique vers l'Amérique du Sud, analyse ISO 9001.</p></div>
-
-      <div class="proj-group">Outils du quotidien</div>
-      <div class="proj"><div><h3>Athlé 91 Tracker</h3><small>PWA · Supabase</small></div><p>Suivi des performances pour moi, une coéquipière et notre coach.</p></div>
-      <div class="proj"><div><h3>Garée, MiamMiam, Tempo</h3><small>PWA · GitHub Pages</small></div><p>Retrouver sa voiture en parking souterrain, trouver une recette avec ce qu'on a dans le frigo, créer des capsules de contenu personnalisées.</p></div>
-      <div class="proj"><div><h3>LaminaFidelity</h3><small>Carte de fidélité digitale</small></div><p>Carte de fidélité digitale pour commerces indépendants.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="container">
-    <div class="head reveal">
-      <span class="tag">Compétences</span>
-      <h2 class="title">Ce que je <em>maîtrise</em>, ce que j'apprends</h2>
-    </div>
-    <div class="reveal">
-      <div class="skill"><h3>Amélioration continue</h3><p>PDCA, 5S, SIPOC, VSM, Kanban, Kaizen, Ishikawa, 5 Pourquoi, AMDEC. Notions de DMAIC. Conduite du changement. Normes ISO 9001, 14001 et 45001 vues en cours.</p></div>
-      <div class="skill"><h3>Supply chain</h3><p>Gestion des stocks et inventaires, analyse des flux, planification (MRP, DRP, PDP), BPMN, programmation linéaire.</p></div>
-      <div class="skill"><h3>Outils et données</h3><p>Excel avancé et tableaux croisés dynamiques, WMS (en entreprise), MicroStrategy, e-Prelude (en formation), Power BI et DAX en progression, Odoo et ERPNext en autodidacte, Google Workspace, Pack Office.</p></div>
-      <div class="skill"><h3>Numérique et IA</h3><p>HTML, CSS, GitHub, Supabase, Vercel. JavaScript en apprentissage. Claude, Claude Code, ChatGPT, Gemini, NotebookLM, utilisés avec esprit critique.</p></div>
-      <div class="skill"><h3>Je développe en ce moment</h3><p>Conduite du changement et animation d'un projet avec une équipe. Lean appliqué au terrain (PDCA, puis DMAIC). Analyse de données et restitution à une direction (Power BI, DAX, MicroStrategy). Prise de parole et présentation de projet. Anglais, avec l'ambition d'un niveau professionnel.</p></div>
-      <div class="skill"><h3>Qualités</h3><p>Organisation, rigueur, autonomie, esprit d'équipe, adaptabilité, force de proposition, goût du résultat, prise d'initiative.</p></div>
-      <div class="skill"><h3>Langues</h3><p>Français (maternelle), anglais B1, espagnol A2, chinois débutant.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="white" id="beauty">
-  <div class="container">
-    <div class="head reveal">
-      <span class="tag">Entrepreneuriat</span>
-      <h2 class="title">Cofondatrice de <em>Beauty Fidelity</em></h2>
-    </div>
-    <div class="bf reveal">
-      <div>
-        <p>Beauty Fidelity est une carte de fidélité digitale pour les professionnelles de la beauté. La cliente scanne un QR code et ajoute sa carte dans Apple Wallet ou Google Wallet, sans application à télécharger.</p>
-        <p>Je m'occupe de la communication et des vidéos, de la relation avec les professionnelles, de la prospection de partenaires et du cadrage du site et de l'application. Mon associé Adrien est le commercial.</p>
-        <div class="cta" style="margin-top:22px">
-          <a href="beauty-fidelity.html" class="btn btn-p">En savoir plus</a>
-          <a href="https://beautyfidelity.com" class="btn btn-o" target="_blank" rel="noopener">beautyfidelity.com</a>
-        </div>
-      </div>
-      <ul>
-        <li><strong>Produit :</strong> points ou tampons, niveaux, récompenses, cartes cadeaux</li>
-        <li><strong>Pour qui :</strong> prestataires beauté indépendantes et instituts</li>
-        <li><strong>Réalisé :</strong> site, application, e-book, séries vidéo, présence à un salon</li>
-        <li><strong>Ce que j'y apprends :</strong> relation client, prospection, pilotage, prise de décision</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="documents">
-  <div class="container">
-    <div class="head reveal">
-      <span class="tag">Documents</span>
-      <h2 class="title">À <em>télécharger</em></h2>
-    </div>
-    <div class="docs reveal">
-      <a class="doc" href="documents/CV_Margaux_Grego.pdf" download><h3>Curriculum Vitae</h3><p>Mon parcours, mes expériences et mes compétences.</p><span>Télécharger le PDF ↓</span></a>
-      <a class="doc" href="documents/Planning_Alternance_2026-2027.pdf" download><h3>Planning d'alternance</h3><p>Calendrier 2026-2027 : 2 semaines en entreprise, 1 semaine en formation.</p><span>Télécharger le PDF ↓</span></a>
     </div>
   </div>
 </section>
@@ -361,7 +331,6 @@ section{padding:76px 24px}.hero{padding:104px 24px 60px}
   <div class="container reveal">
     <span class="tag">Contact</span>
     <h2>Parlons de <em>votre projet</em></h2>
-    <p class="lead">Une entreprise, une école, une idée d'amélioration : écrivez-moi, je réponds volontiers.</p>
     <a href="mailto:margauxgrego@gmail.com" class="btn btn-p">margauxgrego@gmail.com</a>
     <div class="links">
       <a href="https://github.com/margauxgrego" class="btn btn-o" target="_blank" rel="noopener">GitHub</a>
