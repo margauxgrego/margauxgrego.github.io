@@ -8,12 +8,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23faf6ed'/><text x='50' y='62' text-anchor='middle' font-family='Georgia, serif' font-size='38' font-weight='600' fill='%23c89030'>M.G</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7fbfe;--surface:#fff;--ink:#393536;--soft:#5f5a5b;--light:#9a9697;--line:#e3edf3;--blue:#008fd2;--blue-d:#006fa6;--blue-l:#dff2fb;--pink:#e83386;--pink-l:#fde3ef}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:'Calibri','Carlito',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.1}
 a{color:inherit;text-decoration:none}
 nav{position:fixed;top:20px;left:20px;right:20px;max-width:1200px;margin:0 auto;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);z-index:100;padding:12px 28px;border-radius:100px;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
@@ -23,7 +23,7 @@ nav{position:fixed;top:20px;left:20px;right:20px;max-width:1200px;margin:0 auto;
 .nav-links a{padding:8px 14px;border-radius:100px;color:var(--soft);transition:background .2s,color .2s}
 .nav-links a:hover{background:var(--blue);color:#fff}
 .nav-links a.hl{background:var(--pink);color:#fff;font-weight:600}
-.mobile-toggle{display:none;background:var(--blue);color:#fff;border:none;padding:9px 16px;border-radius:100px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.mobile-toggle{display:none;background:var(--blue);color:#fff;border:none;padding:9px 16px;border-radius:100px;font:600 13px 'Calibri','Carlito',sans-serif;cursor:pointer}
 section{padding:96px 48px}
 .container{max-width:1100px;margin:0 auto}
 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-d);background:var(--blue-l);padding:6px 16px;border-radius:100px;margin-bottom:20px}
@@ -138,6 +138,46 @@ nav{padding:12px 20px;top:14px;left:14px;right:14px}.nav-links{display:none}
 .flow{flex-direction:column;gap:6px}.flow div,.flow div:first-child{clip-path:none;margin:0;border-radius:12px;padding:14px 18px}
 .bfbox{grid-template-columns:1fr;padding:28px}.skillrow{grid-template-columns:1fr;gap:8px}
 .init{flex-direction:column;align-items:flex-start}.footer{flex-direction:column;gap:6px;text-align:center}}
+
+/* ── DA v4 : reprend mes PowerPoint Chronopost (blanc, bleu #007DBD, orange #E07B00, pastilles rondes, blocs arrondis clairs sans ombre) ── */
+:root{--blue:#007dbd;--blue-d:#005f91;--blue-l:#e3f1fb;--orange:#e07b00;--orange-l:#fde9d0;--ink:#383335;--soft:#55504f;--line:#e5e9ee;--bg:#fff;--grey:#f1f2f4}
+body{background:#fff;font-size:17px}
+.white{background:#f6f9fc}
+h1,h2,h3{font-weight:700;letter-spacing:-.01em}
+h2.title{color:var(--blue)}h2.title em,.contact h2 em,.hero h1 em{color:var(--orange);font-style:normal}
+.hero h1{color:var(--blue)}.hero h1 span{color:var(--blue)}
+.tag,.tag.pink{background:var(--blue-l);color:var(--blue-d)}
+.btn-p,.btn-k{background:var(--blue)}.btn-p:hover,.btn-k:hover{background:var(--blue-d)}
+.nav-links a.hl{background:var(--orange)}.nav-links a:hover{background:var(--blue)}
+nav{box-shadow:none}
+.logo img{border-color:var(--blue)}
+.portrait{border-radius:50% 50% 32px 32px/38% 38% 32px 32px;box-shadow:none}
+.portrait::after{display:none}
+.carousel{border-radius:32px;box-shadow:none}
+.fig b{color:var(--blue)}.fig:nth-child(even) b{color:var(--orange)}
+.timeline{box-shadow:none;background:none;gap:10px;border-radius:0}
+.timeline div{border-radius:100px;color:#fff}
+.t1,.t2,.t3{background:#bfc5cc;color:var(--ink)!important}.t4{background:var(--orange)}
+.xp-main,.xp-card,.pj,.doc{background:var(--grey);border:none;border-radius:28px;box-shadow:none;backdrop-filter:none}
+.xp-main{background:var(--blue-l);border-top:none}
+.xp-card .when{color:var(--blue-d)}.xp-card .where{color:var(--orange)}
+.steps li::before{background:var(--blue);color:#fff}
+.init{background:var(--orange-l)}.init b{background:var(--orange)}
+.pj .big,.pj:nth-child(even) .big{color:var(--blue)}.pj:nth-child(even) .big{color:var(--orange)}
+.chip{background:#fff;border:none}.chip.m{background:var(--blue);color:#fff}.chip.p{background:var(--orange-l);color:var(--orange)}
+.legend i[style*="pink"]{background:var(--orange)!important}
+.dark{background:var(--blue-l);color:var(--ink)}
+.dark .tag{background:#fff;color:var(--blue-d)}
+.dark h2.title{color:var(--blue)}.dark h2.title span{color:var(--orange)!important}
+.dark .intro,.dark .mem p{color:var(--soft)}
+.bignum{color:var(--orange)}.dark .bignum small{color:var(--soft)}
+.flow div{color:#fff}.f1{background:#8a9099}.f2{background:var(--blue)}.f3{background:#4aa3d3}.f4{background:var(--orange)}
+.bfbox{background:#fdeaf3;box-shadow:none;border-radius:32px}
+.bfbox .tag{background:#fff;color:var(--pink)}.bfbox .btn-k{background:var(--pink)}.bfbox .btn-k:hover{background:#c52674}
+.bfbox .chip.p{background:#fff;color:var(--pink)}
+.carousel-dots button.active,.carousel-btn:hover{background:var(--orange)}
+.cvnote b{color:var(--orange)}
+.badge{box-shadow:none;background:var(--grey);border:none}
 </style>
 </head>
 <body>
@@ -258,13 +298,13 @@ nav{padding:12px 20px;top:14px;left:14px;right:14px}.nav-links{display:none}
       <img src="images/logo-beautyfidelity.png" alt="Logo Beauty Fidelity">
       <div>
         <span class="tag pink">Entrepreneuriat</span>
-        <h3>Beauty Fidelity, cofondée avec Adrien</h3>
+        <h3>Beauty Fidelity, cofondée avec mon associé</h3>
         <p>Une carte de fidélité digitale pour les professionnelles de la beauté : un QR code, la carte dans Apple Wallet ou Google Wallet, aucune application à télécharger. En 4 mois, en étant force de proposition et réactifs, nous nous sommes fait connaître. J'y apprends à décider en tirant les leçons du passé et de nos erreurs. Je m'occupe de la communication, des vidéos, de la prospection et du cadrage du produit.</p>
         <div class="cta">
           <a href="beauty-fidelity.html" class="btn btn-k">En savoir plus</a>
           <a href="https://beautyfidelity.com" target="_blank" rel="noopener" class="btn btn-o">beautyfidelity.com</a>
         </div>
-        <div class="chips"><span class="chip p">Site et application</span><span class="chip p">E-book</span><span class="chip p">Séries vidéo</span><span class="chip p">Salon Aynalia</span></div>
+        <div class="chips"><span class="chip p">Site et application</span><span class="chip p">E-book</span><span class="chip p">Séries vidéo</span><span class="chip p">Salon beauté</span></div>
       </div>
     </div>
   </div>
