@@ -225,6 +225,7 @@ section>.container{position:relative;z-index:1}
 #projects::before,#about::before{background:var(--orange-l);right:auto;left:-150px;top:auto;bottom:-170px}
 .pj,.xp-card{background:#fff;border:2px solid var(--blue-l)}
 .pj:nth-child(even){border-color:var(--orange-l)}
+.skgrp{font-size:1.15rem;color:var(--blue-d);margin:30px 0 6px;padding-bottom:6px;border-bottom:2px solid var(--blue-l)}.skgrp:first-child{margin-top:0}
 </style>
 </head>
 <body>
@@ -232,12 +233,12 @@ section>.container{position:relative;z-index:1}
 <nav>
   <a href="#" class="logo"><img src="images/profil.jpg" alt="Margaux Grego">Margaux Grego</a>
   <ul class="nav-links" id="navLinks">
+    <li><a href="#apres">Objectif</a></li>
     <li><a href="#skills">Compétences</a></li>
     <li><a href="#parcours">Parcours</a></li>
     <li><a href="#memoire">Mémoire</a></li>
     <li><a href="#projects">Projets</a></li>
     <li><a href="#beauty">Entrepreneuriat</a></li>
-    <li><a href="#apres">Après le BUT</a></li>
     <li><a href="#cv" class="hl">Voir mon CV</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -262,12 +263,27 @@ section>.container{position:relative;z-index:1}
   </div>
 </header>
 
+<section class="white" id="apres">
+  <div class="container reveal">
+    <div class="head">
+      <span class="tag">Après le BUT</span>
+      <h2 class="title">Objectif : un bac +5 <em>en alternance</em></h2>
+      <p class="lead2">Après le BUT, la suite logique est un bac +5 (master ou autre diplôme reconnu par l'État), en alternance, partout en France. Disponible dès le 8 septembre 2027.</p>
+    </div>
+    <div class="proj">
+      <div class="pj"><div class="big">1</div><h3>Se spécialiser</h3><p>Approfondir l'amélioration continue (rendre le travail des équipes plus simple et plus efficace) et la supply chain digitale (une logistique pilotée par les données et l'IA).</p></div>
+      <div class="pj"><div class="big">2</div><h3>Devenir responsable amélioration continue</h3><p>Conduire des projets qui changent concrètement le quotidien des équipes, dans un grand groupe, avec une dimension internationale.</p></div>
+      <div class="pj"><div class="big">3</div><h3>Puis diriger une entreprise</h3><p>Innover tout en restant proche du terrain. Beauty Fidelity sert déjà de terrain d'entraînement.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="skills">
   <div class="container">
     <div class="head reveal">
       <span class="tag">Compétences</span>
       <h2 class="title">Les <em>compétences</em> clés</h2>
-      <p class="lead2">Quatre gestes au cœur de l'amélioration continue, pratiqués en entreprise et en projet.</p>
+      <p class="lead2">Quatre gestes au cœur de l'amélioration continue, puis les savoir-faire techniques (hard skills) et les qualités personnelles (soft skills).</p>
     </div>
     <div class="kp reveal">
       <div><div class="pill">1</div><b>Diagnostiquer</b><span>Cartographier un processus, trouver les causes : SIPOC, VSM, Ishikawa, 5 Pourquoi</span></div>
@@ -277,11 +293,15 @@ section>.container{position:relative;z-index:1}
     </div>
     <div class="legend reveal"><span><i style="background:var(--blue)"></i>Maîtrisé ou utilisé en entreprise</span><span><i style="background:var(--orange)"></i>En progression</span><span><i style="background:#cfd8de"></i>En apprentissage</span></div>
     <div class="reveal">
+      <h3 class="skgrp">Hard skills · savoir-faire techniques</h3>
       <div class="skillrow"><h3>Amélioration continue</h3><div class="chips" style="margin:0"><span class="chip m">PDCA</span><span class="chip m">5S</span><span class="chip m">SIPOC</span><span class="chip m">VSM</span><span class="chip m">Ishikawa</span><span class="chip m">AMDEC</span><span class="chip p">DMAIC</span><span class="chip p">Conduite du changement</span></div></div>
       <div class="skillrow"><h3>Supply chain</h3><div class="chips" style="margin:0"><span class="chip m">Stocks et inventaires</span><span class="chip m">Analyse des flux</span><span class="chip m">WMS</span><span class="chip p">MRP, DRP, PDP</span><span class="chip p">e-Prelude</span></div></div>
       <div class="skillrow"><h3>Données et outils</h3><div class="chips" style="margin:0"><span class="chip m">Excel avancé</span><span class="chip m">MicroStrategy</span><span class="chip m">Google Workspace</span><span class="chip p">Power BI, DAX</span><span class="chip">JavaScript</span><span class="chip">Odoo, ERPNext</span></div></div>
       <div class="skillrow"><h3>IA utilisée avec méthode</h3><div class="chips" style="margin:0"><span class="chip m">Claude</span><span class="chip m">Gemini</span><span class="chip m">ChatGPT</span><span class="chip m">NotebookLM</span></div></div>
-      <div class="skillrow"><h3>Langues</h3><div class="chips" style="margin:0"><span class="chip m">Français · maternelle</span><span class="chip p">Anglais · B1</span><span class="chip">Espagnol · A2</span><span class="chip">Chinois · débutant</span></div></div>
+      <div class="skillrow"><h3>Langues</h3><div class="chips" style="margin:0"><span class="chip m">Français · maternelle</span><span class="chip p">Anglais · B1</span><span class="chip">Espagnol · A2</span><span class="chip p">Chinois · en progression</span></div></div>
+      <h3 class="skgrp">Soft skills · qualités personnelles</h3>
+      <div class="skillrow"><h3>Dans l'équipe</h3><div class="chips" style="margin:0"><span class="chip m">Force de proposition</span><span class="chip m">Esprit d'équipe</span><span class="chip m">Pédagogie</span><span class="chip m">Écoute</span></div></div>
+      <div class="skillrow"><h3>Dans le travail</h3><div class="chips" style="margin:0"><span class="chip m">Anticipation</span><span class="chip m">Esprit d'analyse</span><span class="chip m">Autonomie</span><span class="chip m">Goût du résultat</span><span class="chip m">Persévérance</span><span class="chip m">Adaptabilité</span></div></div>
     </div>
   </div>
 </section>
@@ -303,25 +323,25 @@ section>.container{position:relative;z-index:1}
   <div class="container reveal">
     <span class="tag">Projet de mémoire · en cours</span>
     <h2 class="title">Du suivi au Lean : piloter les <span style="color:#e07b00">projets d'amélioration</span></h2>
-    <p class="lead2">Initiative personnelle, menée dans l'équipe Expérience Client de Chronopost. Premier cas d'application : les problèmes récurrents des clients (les irritants), suivis aujourd'hui dans plusieurs outils. Le projet structure un pilotage commun, première étape d'une démarche Lean destinée ensuite aux projets de l'équipe.</p>
+    <p class="lead2"><b>Le constat.</b> Dans l'équipe Expérience Client de Chronopost, les problèmes récurrents des clients (les « irritants ») sont suivis dans plusieurs outils. Pour savoir où en est un sujet, il faut demander.</p>
+    <p class="lead2"><b>Le projet.</b> Un tableau commun, qui regroupe chaque sujet au même endroit. Il prépare la démarche Lean demandée par la direction : une méthode pour améliorer le travail en continu, avec l'équipe. Ce projet est une initiative personnelle. Les irritants sont le premier cas d'application, avant d'autres projets.</p>
+    <div class="flow">
+      <div class="f1">1. Regrouper<small>tous les sujets au même endroit</small></div>
+      <div class="f2">2. Traiter<small>avec les méthodes Lean (PDCA, DMAIC)</small></div>
+      <div class="f3">3. Étendre<small>aux autres projets, puis à l'entreprise</small></div>
+    </div>
+    <div class="kp" style="margin:30px 0">
+      <div><div class="pill">A</div><b>Anticiper</b><span>Les anciens documents (RIDA) sont conservés, avec un plan B si l'essai ne convient pas.</span></div>
+      <div><div class="pill">C</div><b>Conduire le changement</b><span>L'équipe donne son avis à chaque étape. Les rôles de chacun sont définis.</span></div>
+      <div><div class="pill">L</div><b>Appliquer le Lean</b><span>Une méthode et un outil pour chaque étape d'un projet d'amélioration.</span></div>
+      <div><div class="pill">I</div><b>Innover</b><span>Un assistant IA et la saisie vocale pour gagner du temps.</span></div>
+    </div>
     <div class="big3">
       <div><b>100 %</b><span>des sujets au même endroit</span></div>
       <div><b>2 min</b><span>maximum pour savoir où en est un sujet</span></div>
-      <div><b>90 %</b><span>des sujets à jour, de leur détection à leur résolution</span></div>
+      <div><b>90 %</b><span>des sujets à jour</span></div>
     </div>
     <p class="cvnote" style="margin:0 0 24px">Objectifs visés pour 2028, à valider avec la tutrice. Le projet est en cours : ce ne sont pas encore des résultats.</p>
-    <div class="kp" style="margin-bottom:30px">
-      <div><div class="pill">A</div><b>Anticipation</b><span>Plan B prévu : reprise des RIDA, guide de passation, fichier annuel</span></div>
-      <div><div class="pill">C</div><b>Conduite du changement</b><span>Avis de l'équipe à chaque étape, RACI, essai en petit</span></div>
-      <div><div class="pill">L</div><b>Lean</b><span>PDCA, DMAIC et une boîte à outils par étape</span></div>
-      <div><div class="pill">I</div><b>Innovation</b><span>Assistant Gemini, saisie vocale, tableaux qui se remplissent seuls</span></div>
-    </div>
-    <div class="flow">
-      <div class="f1">Diagnostiquer<small>où sont les blocages</small></div>
-      <div class="f2">Proposer<small>avec l'équipe</small></div>
-      <div class="f3">Tester<small>sur 1 ou 2 sujets</small></div>
-      <div class="f4">Étendre<small>puis mesurer</small></div>
-    </div>
     <a href="memoire.html" class="btn btn-p">Voir la présentation du projet</a>
   </div>
 </section>
@@ -336,7 +356,6 @@ section>.container{position:relative;z-index:1}
     <div class="proj reveal">
       <div class="pj"><span class="ctx">Projet d'équipe · IUT d'Évry</span><h3>Évaluer des fournisseurs</h3><dl><dt>Problème</dt><dd>Comparer des fournisseurs de façon objective.</dd><dt>Réalisation</dt><dd>Application web avec une note pondérée : délais 40 %, communication 25 %, qualité 20 %, incidents 15 %.</dd><dt>Résultat</dt><dd>11 versions, puis soutenance.</dd></dl><div class="chips"><span class="chip">JavaScript</span><span class="chip">Firebase</span></div></div>
       <div class="pj"><span class="ctx">SAE · IUT d'Évry</span><h3>Le réseau logistique de Chronopost</h3><dl><dt>Problème</dt><dd>Comprendre comment fonctionne le réseau et où l'améliorer.</dd><dt>Réalisation</dt><dd>Étude du réseau, carte de France et propositions.</dd><dt>Résultat</dt><dd>Rapport remis.</dd></dl><div class="chips"><span class="chip">Analyse des flux</span></div></div>
-      <div class="pj"><span class="ctx">Groupe de 3 · IUT d'Évry</span><h3>Cartographier un flux avec le VSM</h3><dl><dt>Problème</dt><dd>Repérer les pertes dans la réception des fournisseurs d'une entreprise de robots mixeurs.</dd><dt>Réalisation</dt><dd>Cartographie Lean de cette étape.</dd><dt>Résultat</dt><dd>Livrable rendu le 26 novembre 2026.</dd></dl><div class="chips"><span class="chip">Lean</span><span class="chip">VSM</span></div></div>
     </div>
   </div>
 </section>
@@ -348,28 +367,12 @@ section>.container{position:relative;z-index:1}
       <img src="images/logo-beautyfidelity.png" alt="Logo Beauty Fidelity">
       <div>
         <span class="tag pink">Entrepreneuriat</span>
-        <h3>Beauty Fidelity, cofondée avec mon associé</h3>
-        <p>Une carte de fidélité digitale pour les professionnelles de la beauté : un QR code, la carte dans Apple Wallet ou Google Wallet, aucune application à télécharger. En 4 mois, grâce à des décisions rapides et au recul pris sur chaque erreur, la marque a gagné en visibilité. Rôle : communication, vidéos, prospection et cadrage du produit.</p>
+        <h3>Beauty Fidelity</h3>
+        <p>Une carte de fidélité sur téléphone pour les salons de beauté : les clientes la gardent dans leur portefeuille mobile, sans rien installer. Entreprise cofondée avec un associé. En 4 mois, la marque a gagné en visibilité grâce à des décisions rapides.</p>
         <div class="cta">
-          <a href="beauty-fidelity.html" class="btn btn-k">En savoir plus</a>
-          <a href="https://beautyfidelity.com" target="_blank" rel="noopener" class="btn btn-o">beautyfidelity.com</a>
+          <a href="https://beautyfidelity.com" target="_blank" rel="noopener" class="btn btn-k">En savoir plus</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="apres">
-  <div class="container reveal">
-    <div class="head">
-      <span class="tag">Après le BUT</span>
-      <h2 class="title">Objectif : un bac +5 <em>en alternance</em></h2>
-      <p class="lead2">Poursuite en bac +5 (master ou autre diplôme reconnu par l'État), en alternance, partout où se trouve la bonne formation. Disponible dès le 8 septembre 2027.</p>
-    </div>
-    <div class="proj">
-      <div class="pj"><div class="big">1</div><h3>Me spécialiser</h3><p>Amélioration continue et excellence opérationnelle, avec la supply chain digitale : données, IA, outils de pilotage.</p></div>
-      <div class="pj"><div class="big">2</div><h3>Responsable amélioration continue</h3><p>Piloter des projets qui changent le quotidien des équipes, dans un grand groupe, avec une dimension internationale.</p></div>
-      <div class="pj"><div class="big">3</div><h3>Puis dirigeante d'entreprise</h3><p>Innover tout en restant opérationnelle. Beauty Fidelity sert de terrain d'entraînement.</p></div>
     </div>
   </div>
 </section>
@@ -400,13 +403,12 @@ section>.container{position:relative;z-index:1}
       <div class="carousel-dots"></div>
     </div>
     <div class="reveal">
-      <span class="tag">Un peu plus de moi</span>
-      <h2 class="title">Le sport, <em>moteur</em> de la performance</h2>
+      <span class="tag">En dehors du travail</span>
+      <h2 class="title">Le sport, une <em>école de rigueur</em></h2>
       <div class="about-text">
-        <p><strong>Athlétisme</strong> au club Athlé 91 depuis 2021 (hauteur, 400 m haies, longueur) et musculation. Objectif : être bien dans son corps et dans sa tête pour rester performante.</p>
-        <p>Goût des <strong>défis</strong>, des projets d'envergure et du travail réellement utilisé.</p>
-        <p><strong>IA</strong> utilisée comme une associée : critères donnés, résultats vérifiés et corrigés.</p>
-        <p>Et aussi : voyages, escalade, natation, langues.</p>
+        <p><strong>Athlétisme.</strong> Au club Athlé 91 depuis 2021 : saut en hauteur, 400 m haies et saut en longueur.</p>
+        <p><strong>Musculation.</strong> Un entraînement régulier, pour rester en forme et performante.</p>
+        <p><strong>Ce que le sport apporte.</strong> De la persévérance, de la discipline et le goût du défi, des qualités utiles en projet comme en entreprise.</p>
       </div>
     </div>
   </div>
@@ -417,9 +419,9 @@ section>.container{position:relative;z-index:1}
     <span class="tag">Contact</span>
     <h2>Un projet <em>à discuter ?</em></h2>
     <a href="mailto:margauxgrego@gmail.com" class="btn btn-p">margauxgrego@gmail.com</a>
+    <a href="tel:+33782796230" class="btn btn-o" style="margin-left:10px">07 82 79 62 30</a>
     <div class="links">
       <a href="https://www.linkedin.com/in/margaux-grego-05a6a5269" class="btn btn-o" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/margauxgrego" class="btn btn-o" target="_blank" rel="noopener">GitHub</a>
       <a href="https://beautyfidelity.com" class="btn btn-o" target="_blank" rel="noopener">Beauty Fidelity</a>
     </div>
     <div class="footer"><span>© 2027 MARGAUX GREGO</span><span>SAVIGNY-SUR-ORGE · ÎLE-DE-FRANCE</span></div>
